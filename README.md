@@ -279,10 +279,10 @@ author:
   avatar   : "/images/bio-photo.jpg"
   bio      : "Senior, School of Communication, Virginia Tech."
   location : "Blacksburg, VA"
-  email    : "youremail@vt.edu"
-  github   : "yourusername"    # username only, no URL — set blank to hide
-  instagram: "yourusername"    # username only, no URL — set blank to hide
-  linkedin : "yourusername"    # username only, no URL — set blank to hide
+  email    : "lillydonohoe@vt.edu"
+  github   : "lillydonohoe"    # username only, no URL — set blank to hide
+  instagram: "lillydonohoe"    # username only, no URL — set blank to hide
+  linkedin : "lillydonohoe"    # username only, no URL — set blank to hide
 # ============================================================
 # END EDIT ZONE
 # ============================================================
