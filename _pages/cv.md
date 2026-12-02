@@ -44,8 +44,8 @@ B.A in Communication / Minor: Professional Sales / GPA: 3.72 / Dean’s List (Al
 ## Coursework Represented in This Portfolio
 
 - CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
+- AFST 1714: Introduction to African American Studies (Senior, Fall 2026)
 - CMST 3124: Interpersonal Communication (Junior, Spring 2026)
-- COMM 2124: Intro Comm Research (Junior, Spring 2026)
 - COMM 2024: Media Writing (Sophomore, Fall 2024)
 - COMM 1015 & COMM 1016: Communciation Skills (Freshman, Fall & Spring)
 

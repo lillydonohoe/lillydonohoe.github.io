@@ -2,7 +2,7 @@
 title: "Personal Essay: Leading the Way"
 excerpt: "A personal essay exploring leadership as a core value through childhood experiences, athletic leadership, and student involvement, emphasizing the importance of listening, empathy, and advocacy."
 collection: portfolio
-course: "COMM 1015: Introduction to Communication"
+course: "COMM 1015: Communciation Skills"
 term: "Fall 2023"
 date: 2023-10-17
 ---
