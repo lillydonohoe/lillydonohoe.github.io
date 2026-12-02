@@ -26,7 +26,7 @@ date: 2026-11-03
 
 **DATE:** November 3, 2026
 
-**Subject:** How AI-Assisted Writing Changes Human Communication
+**SUBJECT:** How AI-Assisted Writing Changes Human Communication
 
 **Topic and Purpose**
 
