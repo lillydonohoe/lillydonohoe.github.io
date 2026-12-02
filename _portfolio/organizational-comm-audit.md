@@ -53,8 +53,11 @@ date: 2023-10-17
   Rizvi, H. (2023, February 13). Good vs. effective leadership skills: Which is more important? Hidayat Rizvi. https://hidayatrizvi.com/good-vs-effective-leadership/
 </p>
 
+</section>
+
 ---
-**Reflection** 
+
+**Reflection**
 
 Looking back at this essay from my freshman year, I can see how my understanding of leadership and communication has evolved. At the time, I relied primarily on personal experiences to explain what effective leadership meant to me. Now, as a senior, I can connect those experiences to established communication theories and scholarly research. This essay is particularly meaningful when compared to my senior-year presentation on effective workplace leadership, as it demonstrates my academic and professional growth throughout my four years at Virginia Tech.
 
