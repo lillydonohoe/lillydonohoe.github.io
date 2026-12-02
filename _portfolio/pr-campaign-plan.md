@@ -4,7 +4,8 @@ excerpt: "A collaboratively written podcast script applying interpersonal commun
 collection: portfolio
 course: "CMST 3124: Interpersonal Communication"
 term: "Spring 2026"
-date: 2026-04-26
+date: 2026-05-11
+date_display: "May 11th, 2026"
 ---
 
 <!-- ============================================================ -->
