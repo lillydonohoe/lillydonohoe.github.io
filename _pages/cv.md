@@ -29,7 +29,7 @@ B.A in Communication / Minor: Professional Sales / GPA: 3.72 / Dean’s List (Al
 - **HR Policy & Employee Communications:** Rewrote 90-page employee handbook & created concise new-hire guide adopted into onboarding; maintained organizational charts & staffing reports 
 
 
-**MOXIE| Custom-Branded Merchandise & Online B2B Company Store Platform** — Operations & Client Project Delivery Intern (Summers 2024 - 2025)
+**MOXIE | Custom-Branded Merchandise & Online B2B Company Store Platform** — Operations & Client Project Delivery Intern (Summers 2024 - 2025)
 - **Client Delivery & Cross-Functional Operations:** Coordinated B2B merchandise programs across Sales, Production & Operations for 5+ enterprise accounts, contributing to 20% FY2025 sales growth 
 - **Process Optimization & Reporting:** Managed 1,000+ units/day with 100% accuracy, reducing shipping times 10%; maintained inventory/order tracking across 100+ SKUs in Sitecore & Excel  
 
